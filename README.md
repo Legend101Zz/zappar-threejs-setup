@@ -14,3 +14,8 @@ npm run dev
 
 #License
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Development log
+
+### 2026-06-27
+- Rework the error message so the reported count matches the count actually performed.
