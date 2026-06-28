@@ -19,3 +19,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ### 2026-06-27
 - Rework the error message so the reported count matches the count actually performed.
+
+### 2026-06-28
+- Fix the read path so the old behaviour stays reachable behind the same flag.
