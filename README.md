@@ -22,3 +22,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ### 2026-06-28
 - Fix the read path so the old behaviour stays reachable behind the same flag.
+
+### 2026-06-29
+- Tighten the build step so the ordering holds across runs.
