@@ -25,3 +25,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ### 2026-06-29
 - Tighten the build step so the ordering holds across runs.
+
+### 2026-07-14
+- Tighten the environment variable so a failure names the thing that actually failed.
