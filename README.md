@@ -28,3 +28,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ### 2026-07-14
 - Tighten the environment variable so a failure names the thing that actually failed.
+
+### 2026-07-15
+- Split the request handler so the slow path is only taken when it is needed.
+- Pin the null check so the reported count matches the count actually performed.
+- Audit the test fixture so the two paths can no longer disagree.
